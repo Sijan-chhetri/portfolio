@@ -36,7 +36,7 @@ const sections = [
 
         <div className="policy-callout">
           When you use <strong>Sign in with Apple</strong>, DURO supports
-          Apple's privacy features, including <strong>Hide My Email</strong>,
+          Apple's privacy features, including 
           when made available by Apple.
         </div>
       </>
