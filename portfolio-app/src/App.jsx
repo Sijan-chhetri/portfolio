@@ -15,6 +15,7 @@ import LoadingScreen from "./components/LoadingScreen";
 
 // Privacy Policy
 import DuroPrivacyPolicy from "./pages/DuroPrivacy";
+import DuroPrivacyPolicy from "./pages/loyalityprivacy";
 
 export default function App() {
   const [darkMode, setDarkMode] = useState(() => {
@@ -47,6 +48,14 @@ export default function App() {
   if (path === "/privacy-policy" || path === "/privacy-policy/") {
     return <DuroPrivacyPolicy />;
   }
+
+  if (path === "/loyalty-privacy-policy") {
+    return <LoyalityPrivacy />;
+  }
+
+
+
+ 
 
   // Main Website
   return (
